@@ -8,7 +8,7 @@ window.translations.pt = {
   "hero.cta": "Confirmar presença",
   "story.label": "Nossa história",
   "story.title": "Como tudo começou",
-  "story.text": "[Placeholder — troquem por sua história real] Pedro e Erin se conheceram em uma tarde comum que se tornou extraordinária. O que começou como uma conversa despretensiosa virou jantares, viagens e uma cumplicidade que nenhum dos dois esperava encontrar. Anos depois, entre risadas e planos feitos aos poucos, decidiram que era hora de começar o resto da vida — juntos, para sempre.",
+  "story.text": "Pedro e Erin se conheceram na cidade natal da Erin, Dunedin na Nova Zelândia, durante o final do doutorado do Pedro. Tudo começou com um café a tarde, que levou a um drink a noite, que levou ao Requiem do Mozart (que romântico!). Eles foram se aproximando e se tornaram o refúgio um do outro, criando o próprio mundo deles baseado no carbonara da Erin e em Dowton Abbey. O amor deles os levaram a estarem juntos em três países e à diversas viagens e aventuras. Eles querem continuar viajando, e continuar conhecendo o mundo um ao lado do outro. Eles se amam tanto que estão se casando um com o outro pela segunda vez! E eles querem que você esteja lá celebrarando esse dia especial com eles!",
   "details.label": "O grande dia",
   "details.title": "Detalhes da celebração",
   "details.ceremony.kicker": "Cerimônia",

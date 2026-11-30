@@ -8,7 +8,7 @@ window.translations.en = {
   "hero.cta": "RSVP",
   "story.label": "Our story",
   "story.title": "How it started",
-  "story.text": "[Placeholder — swap in your real story] Pedro and Erin met on an ordinary afternoon that turned out to be anything but. What began as an easy conversation turned into dinners, trips, and a closeness neither of them expected to find. Years later, between laughter and plans made slowly, they decided it was time to start the rest of their life — together, for good.",
+  "story.text": "Pedro and Erin met in Erin's hometown – Dunedin, New Zealand – during the end of Pedro's PhD. Everything started with a afternoon coffee, that led into a drink at night, that led to Mozart's Requiem (how romantic!). They grew closer to one another and became each other's safe place, creating their own little world around Erin's carbonara and Downton Abbey. Their love took them to live together in three different countries and to several trips and adventures. They want to keep their travel bug alive, getting to know the world together. They love each other so much that they are getting married for the second time! And they want you to be there celebrating this special day with them!",
   "details.label": "The big day",
   "details.title": "Celebration details",
   "details.ceremony.kicker": "Ceremony",
