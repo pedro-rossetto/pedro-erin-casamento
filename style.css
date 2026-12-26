@@ -302,31 +302,65 @@ section h2 {
   margin-bottom: 32px;
 }
 
-.pix-card {
+.gift-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 16px;
+  max-width: 860px;
+  margin-bottom: 28px;
+}
+
+.gift-option {
   border: 1px solid var(--line);
-  padding: 28px 32px;
-  max-width: 420px;
+  max-width: 320px;
+  padding: 16px;
   background: var(--stone);
 }
 
-.pix-label {
-  font-size: 13px;
-  letter-spacing: 0.1em;
-  color: var(--gold);
-  margin: 0 0 10px;
+.gift-option-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  margin-bottom: 16px;
 }
 
-.pix-key {
+.gift-option h3 {
   font-family: var(--serif);
-  font-size: 20px;
-  margin: 0 0 8px;
+  font-size: 22px;
+  font-weight: 500;
+  margin: 0 0 16px;
 }
 
-.pix-note {
-  font-size: 13px;
-  color: var(--ink-soft);
-  font-style: italic;
-  margin: 0;
+.gift-option-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.gift-option-link:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.gift-option-link:hover .gift-option-button,
+.gift-option-link:focus-visible .gift-option-button {
+  background: var(--gold);
+}
+
+.gift-option-button {
+  display: block;
+  padding: 12px 16px;
+  background: var(--ink);
+  color: var(--paper);
+  text-align: center;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.gift-option-button:hover,
+.gift-option-button:focus-visible {
+  background: var(--gold);
 }
 
 /* FAQ */

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <rect width="600" height="420" fill="#f7f4ec"/>
+  <rect x="36" y="36" width="528" height="348" rx="4" fill="#eee9dd" stroke="#263226" stroke-opacity=".15" stroke-width="2"/>
+  <text x="300" y="190" fill="#263226" font-family="sans-serif" font-size="28" text-anchor="middle">PIX QR</text>
+  <text x="300" y="236" fill="#4a564a" font-family="sans-serif" font-size="20" text-anchor="middle">QR code will be added here</text>
+  <text x="300" y="270" fill="#4a564a" font-family="sans-serif" font-size="20" text-anchor="middle">O código QR será adicionado aqui</text>
+</svg>
